@@ -235,4 +235,4 @@ body[data-skin="c"] #rail{display:grid}
 .tsw button{padding:6px 10px;font-size:13px;line-height:1.4;color:var(--ink-2);white-space:nowrap}
 .tsw button.is-on{background:var(--ink);color:var(--bg)}
 .doc-bar .tsw{margin-left:auto;margin-right:0}
-@media(max-width:820px){.topbar{flex-wrap:wrap;row-gap:10px}.top-date{margin-left:auto;order:2}.tsw{order:3;margin-left:0}}
+@media(max-width:820px){.topbar{flex-wrap:wrap;row-gap:10px}.top-date{margin-left:auto;order:2}.tsw{order:3;margin-left:0}.mk-facts span{white-space:normal}}   /* 市况事实段桌面单行、手机换行（1216：12-15 量能段带引语过长撑破 375） */
